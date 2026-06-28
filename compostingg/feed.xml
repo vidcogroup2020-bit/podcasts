@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Composting Guide Podcast</title>
+    <link>https://compostingg.com</link>
+    <description>Welcome to Composting Guide, your friendly neighborhood podcast dedicated to making home composting and organic gardening accessible, enjoyable, and incredibly rewarding! Are you tired of tossing food scraps into the trash and want to give back to your soil? Or perhaps you&#x27;re dreaming of a thriving garden but feel overwhelmed by where to start? You&#x27;ve come to the right place! We break down complex composting into easy-to-understand steps. From choosing the right compost bin for your space to troubleshooting common issues, we cover it all with a smile and practical tips. Join us and discover the magic of turning waste into black gold. Each episode of Composting Guide is packed with inspiration. We&#x27;ll explore different composting methods and share stories from fellow gardeners and composters. Learn how to enrich your soil, reduce your environmental footprint, and grow healthier food. Whether you&#x27;re a complete beginner or looking to refine your skills, our goal is to empower you to create a sustainable garden right in your own backyard. Visit us at https://compostingg.com for more resources and to join our growing community of green thumbs! Let&#x27;s get composting and gardening together!</description>
+    <language>en-us</language>
+    <itunes:author>Composting Guide Podcast</itunes:author>
+    <itunes:summary>Welcome to Composting Guide, your friendly neighborhood podcast dedicated to making home composting and organic gardening accessible, enjoyable, and incredibly rewarding! Are you tired of tossing food scraps into the trash and want to give back to your soil? Or perhaps you&#x27;re dreaming of a thriving garden but feel overwhelmed by where to start? You&#x27;ve come to the right place! We break down complex composting into easy-to-understand steps. From choosing the right compost bin for your space to troubleshooting common issues, we cover it all with a smile and practical tips. Join us and discover the magic of turning waste into black gold. Each episode of Composting Guide is packed with inspiration. We&#x27;ll explore different composting methods and share stories from fellow gardeners and composters. Learn how to enrich your soil, reduce your environmental footprint, and grow healthier food. Whether you&#x27;re a complete beginner or looking to refine your skills, our goal is to empower you to create a sustainable garden right in your own backyard. Visit us at https://compostingg.com for more resources and to join our growing community of green thumbs! Let&#x27;s get composting and gardening together!</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/compostingg/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/compostingg/cover.jpg</url><title>Composting Guide Podcast</title><link>https://compostingg.com</link></image>
+    <item>
+      <title>Composting 101: Your Green Bin Journey Begins</title>
+      <description>Welcome to Composting Guide! This episode is your essential starting point for transforming kitchen scraps and yard waste into nutrient-rich compost. We&#x27;ll demystify the process, cover the &#x27;what&#x27; and &#x27;why&#x27; of composting, and set you up for success. Get ready to reduce waste and boost your garden&#x27;s health. Learn more about getting started at https://compostingg.com.</description>
+      <link>https://compostingg.com</link>
+      <guid isPermaLink="false">compostingg-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/compostingg/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Welcome to Composting Guide! This episode is your essential starting point for transforming kitchen scraps and yard waste into nutrient-rich compost. We&#x27;ll demystify the process, cover the &#x27;what&#x27; and &#x27;why&#x27; of composting, and set you up for success. Get ready to reduce waste and boost your garden&#x27;s health. Learn more about getting started at https://compostingg.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Troubleshooting Common Composting Problems</title>
+      <description>Is your compost pile stinky or not breaking down? Don&#x27;t worry! In this Composting Guide episode, we tackle the most frequent composting challenges. We&#x27;ll discuss common pitfalls like too much moisture, lack of aeration, and the wrong materials. Get practical, easy-to-implement solutions to get your compost back on track for a thriving garden. Visit https://compostingg.com for more tips.</description>
+      <link>https://compostingg.com</link>
+      <guid isPermaLink="false">compostingg-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/compostingg/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Is your compost pile stinky or not breaking down? Don&#x27;t worry! In this Composting Guide episode, we tackle the most frequent composting challenges. We&#x27;ll discuss common pitfalls like too much moisture, lack of aeration, and the wrong materials. Get practical, easy-to-implement solutions to get your compost back on track for a thriving garden. Visit https://compostingg.com for more tips.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Beyond the Bin: Creative Ways to Use Your Compost</title>
+      <description>You&#x27;ve done the work, and now you have beautiful, finished compost! This Composting Guide episode explores fantastic ways to utilize your black gold. We&#x27;ll go beyond simple soil amendment to discuss feeding your vegetable garden, revitalizing houseplants, and even making compost tea for a powerful plant boost. Discover the full potential of your homemade fertilizer at https://compostingg.com.</description>
+      <link>https://compostingg.com</link>
+      <guid isPermaLink="false">compostingg-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/compostingg/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>You&#x27;ve done the work, and now you have beautiful, finished compost! This Composting Guide episode explores fantastic ways to utilize your black gold. We&#x27;ll go beyond simple soil amendment to discuss feeding your vegetable garden, revitalizing houseplants, and even making compost tea for a powerful plant boost. Discover the full potential of your homemade fertilizer at https://compostingg.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

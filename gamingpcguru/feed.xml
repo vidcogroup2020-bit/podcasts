@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Gaming PC Guru Podcast</title>
+    <link>https://gamingpcguru.com</link>
+    <description>Are you ready to level up your gaming experience and build the rig of your dreams? Welcome to Gaming PC Guru, your ultimate destination for all things PC gaming hardware! Whether you&#x27;re a seasoned builder or just starting your journey into the world of custom PCs, we&#x27;ve got you covered. Dive deep into graphics cards with our in-depth reviews and honest opinions. We break down complex specs into easy-to-understand advice, helping you make informed decisions. From budget-friendly builds, we&#x27;re here to guide you every step of the way. Get ready to boost your performance with the knowledge you&#x27;ll gain here. Join us weekly as we discuss cutting-edge technology and tackle your burning questions. Our friendly and helpful approach aims to make PC building accessible and fun for everyone. We&#x27;ll cover everything from case selection to troubleshooting common issues. Visit us at https://gamingpcguru.com for even more resources and community interaction. Subscribe to Gaming PC Guru today and become a true master of your gaming setup! Don&#x27;t miss out!</description>
+    <language>en-us</language>
+    <itunes:author>Gaming PC Guru Podcast</itunes:author>
+    <itunes:summary>Are you ready to level up your gaming experience and build the rig of your dreams? Welcome to Gaming PC Guru, your ultimate destination for all things PC gaming hardware! Whether you&#x27;re a seasoned builder or just starting your journey into the world of custom PCs, we&#x27;ve got you covered. Dive deep into graphics cards with our in-depth reviews and honest opinions. We break down complex specs into easy-to-understand advice, helping you make informed decisions. From budget-friendly builds, we&#x27;re here to guide you every step of the way. Get ready to boost your performance with the knowledge you&#x27;ll gain here. Join us weekly as we discuss cutting-edge technology and tackle your burning questions. Our friendly and helpful approach aims to make PC building accessible and fun for everyone. We&#x27;ll cover everything from case selection to troubleshooting common issues. Visit us at https://gamingpcguru.com for even more resources and community interaction. Subscribe to Gaming PC Guru today and become a true master of your gaming setup! Don&#x27;t miss out!</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/gamingpcguru/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/gamingpcguru/cover.jpg</url><title>Gaming PC Guru Podcast</title><link>https://gamingpcguru.com</link></image>
+    <item>
+      <title>Building Your First Gaming PC: Step-by-Step Guide</title>
+      <description>Embark on your PC building journey! This episode breaks down selecting components, assembly, and the initial setup for your dream gaming machine. We&#x27;ll demystify the process, making it approachable for beginners.  Get ready to game on a PC you built yourself! For more in-depth guides and reviews, visit us at https://gamingpcguru.com.</description>
+      <link>https://gamingpcguru.com</link>
+      <guid isPermaLink="false">gamingpcguru-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/gamingpcguru/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Embark on your PC building journey! This episode breaks down selecting components, assembly, and the initial setup for your dream gaming machine. We&#x27;ll demystify the process, making it approachable for beginners.  Get ready to game on a PC you built yourself! For more in-depth guides and reviews, visit us at https://gamingpcguru.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>GPU Power Up: Choosing the Right Graphics Card</title>
+      <description>The heart of your gaming rig! We dive deep into the latest GPU technologies, comparing performance metrics and explaining what those numbers really mean for your gameplay.  Understand VRAM, ray tracing, and find the perfect graphics card for your budget and desired frame rates.  Find your next GPU upgrade at https://gamingpcguru.com.</description>
+      <link>https://gamingpcguru.com</link>
+      <guid isPermaLink="false">gamingpcguru-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/gamingpcguru/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>The heart of your gaming rig! We dive deep into the latest GPU technologies, comparing performance metrics and explaining what those numbers really mean for your gameplay.  Understand VRAM, ray tracing, and find the perfect graphics card for your budget and desired frame rates.  Find your next GPU upgrade at https://gamingpcguru.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Cooling Your Rig: Essential Tips for Peak Performance</title>
+      <description>Don&#x27;t let heat kill your gaming sessions! This episode explores the critical world of PC cooling, from air coolers to AIO liquid solutions.  Learn how to keep your CPU and GPU running at optimal temperatures for sustained performance and longevity.  Optimize your build&#x27;s thermals with advice from https://gamingpcguru.com.</description>
+      <link>https://gamingpcguru.com</link>
+      <guid isPermaLink="false">gamingpcguru-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/gamingpcguru/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Don&#x27;t let heat kill your gaming sessions! This episode explores the critical world of PC cooling, from air coolers to AIO liquid solutions.  Learn how to keep your CPU and GPU running at optimal temperatures for sustained performance and longevity.  Optimize your build&#x27;s thermals with advice from https://gamingpcguru.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

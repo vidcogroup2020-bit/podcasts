@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Label Our Lefty Podcast</title>
+    <link>https://labelourlefty.com</link>
+    <description>Welcome to Label Our Lefty, the podcast dedicated to making life a little bit easier for the southpaw community! Are you a lefty struggling with everyday tools ? You&#x27;re not alone! Each episode, we dive into the world of products designed specifically for left-handed people, from kitchen gadgets and writing implements to innovative tech solutions. We&#x27;ll share honest reviews, handy tips for navigating a right-handed world, and maybe even a few laughs along the way. Discover amazing brands that will streamline your tasks and boost your productivity. Join us on this journey to celebrate and support all things left-handed. Whether you&#x27;re looking for the perfect ergonomic pen, or simply want to connect with a community that understands your unique experiences, Label Our Lefty is here for you. We&#x27;re passionate about finding solutions that can genuinely improve your daily life. Don&#x27;t miss out on our latest finds and learn how to conquer those everyday challenges. Visit us online at https://labelourlefty.com to explore more resources and connect with fellow lefties. Let&#x27;s label our lefty life with ease and joy.</description>
+    <language>en-us</language>
+    <itunes:author>Label Our Lefty Podcast</itunes:author>
+    <itunes:summary>Welcome to Label Our Lefty, the podcast dedicated to making life a little bit easier for the southpaw community! Are you a lefty struggling with everyday tools ? You&#x27;re not alone! Each episode, we dive into the world of products designed specifically for left-handed people, from kitchen gadgets and writing implements to innovative tech solutions. We&#x27;ll share honest reviews, handy tips for navigating a right-handed world, and maybe even a few laughs along the way. Discover amazing brands that will streamline your tasks and boost your productivity. Join us on this journey to celebrate and support all things left-handed. Whether you&#x27;re looking for the perfect ergonomic pen, or simply want to connect with a community that understands your unique experiences, Label Our Lefty is here for you. We&#x27;re passionate about finding solutions that can genuinely improve your daily life. Don&#x27;t miss out on our latest finds and learn how to conquer those everyday challenges. Visit us online at https://labelourlefty.com to explore more resources and connect with fellow lefties. Let&#x27;s label our lefty life with ease and joy.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/labelourlefty/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/labelourlefty/cover.jpg</url><title>Label Our Lefty Podcast</title><link>https://labelourlefty.com</link></image>
+    <item>
+      <title>Welcome to Label Our Lefty: Your Ambidextrous Advantage!</title>
+      <description>Hey there, fellow southpaws! Welcome to the very first episode of Label Our Lefty, your go-to podcast for all things left-handed. We&#x27;re diving into the wonderful world of products designed just for you and sharing tips to make everyday life a little easier. Get ready to embrace your unique abilities and discover amazing tools. Visit us at https://labelourlefty.com for more!</description>
+      <link>https://labelourlefty.com</link>
+      <guid isPermaLink="false">labelourlefty-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/labelourlefty/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Hey there, fellow southpaws! Welcome to the very first episode of Label Our Lefty, your go-to podcast for all things left-handed. We&#x27;re diving into the wonderful world of products designed just for you and sharing tips to make everyday life a little easier. Get ready to embrace your unique abilities and discover amazing tools. Visit us at https://labelourlefty.com for more!</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Kitchen Hacks for the Left-Handed Chef</title>
+      <description>Calling all left-handed cooks and bakers! This episode is all about making your time in the kitchen a breeze. We&#x27;re exploring essential left-handed kitchen tools, from can openers to knives, and sharing clever hacks that will save you frustration. Get ready to chop, stir, and bake with confidence. Find more great ideas on our website: https://labelourlefty.com.</description>
+      <link>https://labelourlefty.com</link>
+      <guid isPermaLink="false">labelourlefty-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/labelourlefty/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Calling all left-handed cooks and bakers! This episode is all about making your time in the kitchen a breeze. We&#x27;re exploring essential left-handed kitchen tools, from can openers to knives, and sharing clever hacks that will save you frustration. Get ready to chop, stir, and bake with confidence. Find more great ideas on our website: https://labelourlefty.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Conquering the Classroom: School Supplies for Lefties</title>
+      <description>Students and educators, this one&#x27;s for you! Navigating the world of school as a lefty can be a challenge, but we&#x27;ve got the solutions. We&#x27;ll be discussing the best notebooks, pens, scissors, and other essential supplies that cater to left-handed learners. Make your academic journey smoother and more comfortable. Discover more at https://labelourlefty.com.</description>
+      <link>https://labelourlefty.com</link>
+      <guid isPermaLink="false">labelourlefty-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/labelourlefty/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Students and educators, this one&#x27;s for you! Navigating the world of school as a lefty can be a challenge, but we&#x27;ve got the solutions. We&#x27;ll be discussing the best notebooks, pens, scissors, and other essential supplies that cater to left-handed learners. Make your academic journey smoother and more comfortable. Discover more at https://labelourlefty.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

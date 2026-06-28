@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Aquarium Guides Podcast</title>
+    <link>https://aquarium-guides.com</link>
+    <description>Welcome to Aquarium Guides, your friendly neighborhood experts for all things aquatic! Whether you&#x27;re dreaming of your first shimmering betta bowl, aiming for a vibrant community tank, or delving into the fascinating world of saltwater reefs, we&#x27;re here to help you make your underwater paradise a reality. Join us as we demystify the science and art of fishkeeping, offering practical advice, troubleshooting tips for common challenges, and inspiring ideas to elevate your home aquarium. From choosing the perfect fish to maintaining crystal-clear water, we cover it all with a clear and concise approach. Learn about filtration, master the art of cycling your tank, and discover beautiful plant choices that will transform your aquarium into a living masterpiece. At Aquarium Guides, we believe that everyone can enjoy the therapeutic beauty of a thriving aquarium. Our episodes are packed with actionable advice for beginners and seasoned hobbyists alike. We&#x27;ll explore different aquarium setups, discuss the best fish for beginners, and share our passion for aquascaping. Get ready for a journey filled with fascinating fish facts, expert interviews, and inspiring stories from fellow fishkeepers. Visit us at https://aquarium-guides.com for more resources and to join our growing community of aquarists. Let&#x27;s create something amazing together!</description>
+    <language>en-us</language>
+    <itunes:author>Aquarium Guides Podcast</itunes:author>
+    <itunes:summary>Welcome to Aquarium Guides, your friendly neighborhood experts for all things aquatic! Whether you&#x27;re dreaming of your first shimmering betta bowl, aiming for a vibrant community tank, or delving into the fascinating world of saltwater reefs, we&#x27;re here to help you make your underwater paradise a reality. Join us as we demystify the science and art of fishkeeping, offering practical advice, troubleshooting tips for common challenges, and inspiring ideas to elevate your home aquarium. From choosing the perfect fish to maintaining crystal-clear water, we cover it all with a clear and concise approach. Learn about filtration, master the art of cycling your tank, and discover beautiful plant choices that will transform your aquarium into a living masterpiece. At Aquarium Guides, we believe that everyone can enjoy the therapeutic beauty of a thriving aquarium. Our episodes are packed with actionable advice for beginners and seasoned hobbyists alike. We&#x27;ll explore different aquarium setups, discuss the best fish for beginners, and share our passion for aquascaping. Get ready for a journey filled with fascinating fish facts, expert interviews, and inspiring stories from fellow fishkeepers. Visit us at https://aquarium-guides.com for more resources and to join our growing community of aquarists. Let&#x27;s create something amazing together!</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/aquarium-guides/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/aquarium-guides/cover.jpg</url><title>Aquarium Guides Podcast</title><link>https://aquarium-guides.com</link></image>
+    <item>
+      <title>Choosing Your First Freshwater Aquarium</title>
+      <description>Dreaming of a vibrant underwater world at home? This episode is your perfect starting point! We&#x27;ll guide you through the exciting process of selecting the ideal first freshwater aquarium, from tank size and equipment to the essentials for happy, healthy fish. Get ready to dive in! Visit us at https://aquarium-guides.com for more resources.</description>
+      <link>https://aquarium-guides.com</link>
+      <guid isPermaLink="false">aquarium-guides-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/aquarium-guides/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Dreaming of a vibrant underwater world at home? This episode is your perfect starting point! We&#x27;ll guide you through the exciting process of selecting the ideal first freshwater aquarium, from tank size and equipment to the essentials for happy, healthy fish. Get ready to dive in! Visit us at https://aquarium-guides.com for more resources.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Cycling Your Aquarium: The Silent Foundation</title>
+      <description>Don&#x27;t skip this crucial step! Learn the science behind &#x27;cycling&#x27; your aquarium to establish beneficial bacteria, ensuring a safe and stable environment for your fish. We&#x27;ll break down the process in simple terms, making it easy to avoid common pitfalls and set your tank up for long-term success. Find more tips at https://aquarium-guides.com.</description>
+      <link>https://aquarium-guides.com</link>
+      <guid isPermaLink="false">aquarium-guides-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/aquarium-guides/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Don&#x27;t skip this crucial step! Learn the science behind &#x27;cycling&#x27; your aquarium to establish beneficial bacteria, ensuring a safe and stable environment for your fish. We&#x27;ll break down the process in simple terms, making it easy to avoid common pitfalls and set your tank up for long-term success. Find more tips at https://aquarium-guides.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Aquascaping Basics: Creating a Beautiful Underwater Landscape</title>
+      <description>Transform your aquarium into a stunning work of art! This episode explores the fascinating world of aquascaping, covering the basics of plant selection, substrate choices, and strategic placement of decor. Learn how to create a visually appealing and functional habitat for your aquatic friends. Discover more inspiration at https://aquarium-guides.com.</description>
+      <link>https://aquarium-guides.com</link>
+      <guid isPermaLink="false">aquarium-guides-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/aquarium-guides/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Transform your aquarium into a stunning work of art! This episode explores the fascinating world of aquascaping, covering the basics of plant selection, substrate choices, and strategic placement of decor. Learn how to create a visually appealing and functional habitat for your aquatic friends. Discover more inspiration at https://aquarium-guides.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

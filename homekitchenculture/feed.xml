@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Home Kitchen Culture Podcast</title>
+    <link>https://homekitchenculture.com</link>
+    <description>Welcome to Home Kitchen Culture, your go-to spot for everything delicious and domestic! Whether you&#x27;re a seasoned chef or just starting to explore your culinary passions, we&#x27;re here to inspire you. Join us as we dive deep into the world of home kitchen appliances, from the humble toaster to cutting-edge ovens. We&#x27;ll explore how these tools can transform your cooking experience, share practical tips, and uncover the secrets to making your kitchen a true hub of activity and flavor. Get ready to elevate your meals with every episode. This podcast is all about celebrating the heart of the home: the kitchen. We believe that with the right knowledge and a little encouragement, anyone can create amazing dishes. We&#x27;ll be featuring ingredient spotlights and chatting with fellow home cooks about their favorite gadgets. So, grab your apron, and let&#x27;s get cooking together! Find more inspiration and resources at https://homekitchenculture.com. Get ready to fall in love with your kitchen all over again with Home Kitchen Culture.</description>
+    <language>en-us</language>
+    <itunes:author>Home Kitchen Culture Podcast</itunes:author>
+    <itunes:summary>Welcome to Home Kitchen Culture, your go-to spot for everything delicious and domestic! Whether you&#x27;re a seasoned chef or just starting to explore your culinary passions, we&#x27;re here to inspire you. Join us as we dive deep into the world of home kitchen appliances, from the humble toaster to cutting-edge ovens. We&#x27;ll explore how these tools can transform your cooking experience, share practical tips, and uncover the secrets to making your kitchen a true hub of activity and flavor. Get ready to elevate your meals with every episode. This podcast is all about celebrating the heart of the home: the kitchen. We believe that with the right knowledge and a little encouragement, anyone can create amazing dishes. We&#x27;ll be featuring ingredient spotlights and chatting with fellow home cooks about their favorite gadgets. So, grab your apron, and let&#x27;s get cooking together! Find more inspiration and resources at https://homekitchenculture.com. Get ready to fall in love with your kitchen all over again with Home Kitchen Culture.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/homekitchenculture/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/homekitchenculture/cover.jpg</url><title>Home Kitchen Culture Podcast</title><link>https://homekitchenculture.com</link></image>
+    <item>
+      <title>The Mighty Stand Mixer: Your Kitchen Powerhouse</title>
+      <description>Dive into the world of stand mixers! We&#x27;ll explore their incredible versatility, from baking perfect cakes to kneading bread dough effortlessly. Discover how this appliance can revolutionize your home cooking and unlock new culinary adventures.  Learn which features matter most for your kitchen needs and find inspiration for your next baking project.  Visit us at https://homekitchenculture.com for more tips and reviews.</description>
+      <link>https://homekitchenculture.com</link>
+      <guid isPermaLink="false">homekitchenculture-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/homekitchenculture/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Dive into the world of stand mixers! We&#x27;ll explore their incredible versatility, from baking perfect cakes to kneading bread dough effortlessly. Discover how this appliance can revolutionize your home cooking and unlock new culinary adventures.  Learn which features matter most for your kitchen needs and find inspiration for your next baking project.  Visit us at https://homekitchenculture.com for more tips and reviews.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Air Fryer Secrets: Crispy Goodness, Healthier Too</title>
+      <description>Uncover the magic of the air fryer! This episode breaks down why air fryers are so popular, offering delicious, crispy results with less oil. We&#x27;ll share tips for achieving perfect textures, explore surprising recipes beyond fries, and discuss essential maintenance. Get ready to enjoy your favorite fried foods with a healthier twist! Find more kitchen appliance insights at https://homekitchenculture.com.</description>
+      <link>https://homekitchenculture.com</link>
+      <guid isPermaLink="false">homekitchenculture-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/homekitchenculture/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Uncover the magic of the air fryer! This episode breaks down why air fryers are so popular, offering delicious, crispy results with less oil. We&#x27;ll share tips for achieving perfect textures, explore surprising recipes beyond fries, and discuss essential maintenance. Get ready to enjoy your favorite fried foods with a healthier twist! Find more kitchen appliance insights at https://homekitchenculture.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Blender Basics: Smoothies to Soups Made Easy</title>
+      <description>From vibrant smoothies to silky smooth soups, blenders are indispensable kitchen tools. In this episode, we demystify blender technology, discuss different types, and highlight essential features for optimal performance. Learn how to get the most out of your blender for delicious and effortless creations. Discover more about your kitchen appliances at https://homekitchenculture.com.</description>
+      <link>https://homekitchenculture.com</link>
+      <guid isPermaLink="false">homekitchenculture-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/homekitchenculture/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>From vibrant smoothies to silky smooth soups, blenders are indispensable kitchen tools. In this episode, we demystify blender technology, discuss different types, and highlight essential features for optimal performance. Learn how to get the most out of your blender for delicious and effortless creations. Discover more about your kitchen appliances at https://homekitchenculture.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Nvidia Review Podcast</title>
+    <link>https://nvidiareview.com</link>
+    <description>Welcome to Nvidia Review, your go-to source for all things Nvidia graphics cards and GPU deep dives! Whether you&#x27;re a seasoned gamer looking for the absolute best or a creative professional needing serious horsepower, we&#x27;re here to help you navigate the complex world of GPUs. Join us as we break down the latest releases, uncover hidden gems, and provide honest, insightful analysis to help you make informed decisions. Get ready for in-depth benchmarks that go beyond the specs, exploring real-world performance and what it means for your setup. This is Nvidia Review. We aim to be your trusted guide, offering practical advice for every budget and use case. From gaming benchmarks that push the limits to creative application performance, we cover it all. Tune in to Nvidia Review for the latest news on the GPU market, and discover how Nvidia&#x27;s technology can elevate your experience. Visit us at https://nvidiareview.com for more and join our community of graphics card enthusiasts. Let&#x27;s get you the GPU that&#x27;s perfect for you, with confidence and clarity.</description>
+    <language>en-us</language>
+    <itunes:author>Nvidia Review Podcast</itunes:author>
+    <itunes:summary>Welcome to Nvidia Review, your go-to source for all things Nvidia graphics cards and GPU deep dives! Whether you&#x27;re a seasoned gamer looking for the absolute best or a creative professional needing serious horsepower, we&#x27;re here to help you navigate the complex world of GPUs. Join us as we break down the latest releases, uncover hidden gems, and provide honest, insightful analysis to help you make informed decisions. Get ready for in-depth benchmarks that go beyond the specs, exploring real-world performance and what it means for your setup. This is Nvidia Review. We aim to be your trusted guide, offering practical advice for every budget and use case. From gaming benchmarks that push the limits to creative application performance, we cover it all. Tune in to Nvidia Review for the latest news on the GPU market, and discover how Nvidia&#x27;s technology can elevate your experience. Visit us at https://nvidiareview.com for more and join our community of graphics card enthusiasts. Let&#x27;s get you the GPU that&#x27;s perfect for you, with confidence and clarity.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/cover.jpg</url><title>Nvidia Review Podcast</title><link>https://nvidiareview.com</link></image>
+    <item>
+      <title>RTX 4070 Ti SUPER: The Sweet Spot Found?</title>
+      <description>We dive deep into the brand-new RTX 4070 Ti SUPER! Is this the ultimate 1440p powerhouse or a 4K contender? We&#x27;ll break down performance, features, and pricing, helping you decide if it&#x27;s worth the upgrade. Don&#x27;t miss our in-depth benchmarks and honest opinions. Get all the details at https://nvidiareview.com.</description>
+      <link>https://nvidiareview.com</link>
+      <guid isPermaLink="false">nvidiareview-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>We dive deep into the brand-new RTX 4070 Ti SUPER! Is this the ultimate 1440p powerhouse or a 4K contender? We&#x27;ll break down performance, features, and pricing, helping you decide if it&#x27;s worth the upgrade. Don&#x27;t miss our in-depth benchmarks and honest opinions. Get all the details at https://nvidiareview.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Budget Gaming Gold: RTX 4060 Performance Tested</title>
+      <description>Looking for great performance without breaking the bank? We put the Nvidia RTX 4060 through its paces in the latest AAA titles. Discover its frame rates, power efficiency, and if it&#x27;s the best value GPU for budget-conscious gamers. Find out if this card is your next gaming companion. Learn more at https://nvidiareview.com.</description>
+      <link>https://nvidiareview.com</link>
+      <guid isPermaLink="false">nvidiareview-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Looking for great performance without breaking the bank? We put the Nvidia RTX 4060 through its paces in the latest AAA titles. Discover its frame rates, power efficiency, and if it&#x27;s the best value GPU for budget-conscious gamers. Find out if this card is your next gaming companion. Learn more at https://nvidiareview.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Unlocking Ray Tracing: RTX 40 Series Power</title>
+      <description>Experience gaming like never before with real-time ray tracing! We explore how the Nvidia RTX 40 series handles this demanding technology across various games. See the visual difference, understand the performance impact, and discover the best GPUs for immersive ray tracing. Your definitive guide awaits at https://nvidiareview.com.</description>
+      <link>https://nvidiareview.com</link>
+      <guid isPermaLink="false">nvidiareview-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Experience gaming like never before with real-time ray tracing! We explore how the Nvidia RTX 40 series handles this demanding technology across various games. See the visual difference, understand the performance impact, and discover the best GPUs for immersive ray tracing. Your definitive guide awaits at https://nvidiareview.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

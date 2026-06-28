@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>KathiJo Skincare Podcast</title>
+    <link>https://kathijoskincare.com</link>
+    <description>Welcome to KathiJo Skincare, your new favorite spot for all things glowy and gorgeous! Join us each week as we dive deep into the world of skincare and beauty, breaking down complex routines into easy steps. Whether you&#x27;re a skincare newbie or a seasoned enthusiast, KathiJo Skincare is here to guide you on your journey to healthier, happier skin. We&#x27;ll be chatting about the latest trends, demystifying those confusing labels, and sharing honest reviews to help you make informed choices. Get ready to feel empowered with practical advice and a whole lot of love. Think of us as your best friend&#x27;s guide to achieving your skin goals. We believe that great skincare is for everyone, and we&#x27;re passionate about making it accessible and enjoyable. We&#x27;ll cover everything from acne solutions to makeup tips that complement your skin&#x27;s well-being. Tune in for laughter and discover how to build a skincare routine that truly works for you. You can also explore our carefully curated products and learn more about our philosophy at https://kathijoskincare.com. Let&#x27;s get glowing together!</description>
+    <language>en-us</language>
+    <itunes:author>KathiJo Skincare Podcast</itunes:author>
+    <itunes:summary>Welcome to KathiJo Skincare, your new favorite spot for all things glowy and gorgeous! Join us each week as we dive deep into the world of skincare and beauty, breaking down complex routines into easy steps. Whether you&#x27;re a skincare newbie or a seasoned enthusiast, KathiJo Skincare is here to guide you on your journey to healthier, happier skin. We&#x27;ll be chatting about the latest trends, demystifying those confusing labels, and sharing honest reviews to help you make informed choices. Get ready to feel empowered with practical advice and a whole lot of love. Think of us as your best friend&#x27;s guide to achieving your skin goals. We believe that great skincare is for everyone, and we&#x27;re passionate about making it accessible and enjoyable. We&#x27;ll cover everything from acne solutions to makeup tips that complement your skin&#x27;s well-being. Tune in for laughter and discover how to build a skincare routine that truly works for you. You can also explore our carefully curated products and learn more about our philosophy at https://kathijoskincare.com. Let&#x27;s get glowing together!</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/kathijoskincare/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/kathijoskincare/cover.jpg</url><title>KathiJo Skincare Podcast</title><link>https://kathijoskincare.com</link></image>
+    <item>
+      <title>Unlocking Radiant Skin: Your Morning Routine Revealed</title>
+      <description>Wake up your skin! Join KathiJo as she shares her top tips for a revitalizing morning skincare routine that leaves you glowing. Discover the essential steps and product recommendations to start your day right and boost your skin&#x27;s natural radiance.  Find all the products and more at https://kathijoskincare.com.</description>
+      <link>https://kathijoskincare.com</link>
+      <guid isPermaLink="false">kathijoskincare-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/kathijoskincare/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Wake up your skin! Join KathiJo as she shares her top tips for a revitalizing morning skincare routine that leaves you glowing. Discover the essential steps and product recommendations to start your day right and boost your skin&#x27;s natural radiance.  Find all the products and more at https://kathijoskincare.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Combatting Congestion: Clearer Skin Starts Now</title>
+      <description>Tired of pesky breakouts and clogged pores? This episode dives deep into effective strategies for clearing congestion and achieving smoother, healthier-looking skin. KathiJo shares her favorite ingredients and techniques to tackle blemishes and prevent future flare-ups. Visit https://kathijoskincare.com for personalized solutions.</description>
+      <link>https://kathijoskincare.com</link>
+      <guid isPermaLink="false">kathijoskincare-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/kathijoskincare/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Tired of pesky breakouts and clogged pores? This episode dives deep into effective strategies for clearing congestion and achieving smoother, healthier-looking skin. KathiJo shares her favorite ingredients and techniques to tackle blemishes and prevent future flare-ups. Visit https://kathijoskincare.com for personalized solutions.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>The Power of Serums: Targeted Skincare for Amazing Results</title>
+      <description>Elevate your skincare game with the magic of serums! Learn how these potent elixirs can address specific concerns like fine lines, dullness, and uneven tone. KathiJo breaks down the science behind effective serums and helps you choose the perfect one for your skin type. Explore our selection at https://kathijoskincare.com.</description>
+      <link>https://kathijoskincare.com</link>
+      <guid isPermaLink="false">kathijoskincare-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/kathijoskincare/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Elevate your skincare game with the magic of serums! Learn how these potent elixirs can address specific concerns like fine lines, dullness, and uneven tone. KathiJo breaks down the science behind effective serums and helps you choose the perfect one for your skin type. Explore our selection at https://kathijoskincare.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

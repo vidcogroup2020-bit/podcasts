@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Kitchen Widgetry Podcast</title>
+    <link>https://kitchenwidgetry.com</link>
+    <description>Welcome to Kitchen Widgetry, your ultimate guide for all things culinary innovation! Are you tired of battling your way through meal prep with dull knives? Do you dream of a kitchen that&#x27;s both functional and fun? Then you&#x27;ve found your tribe! Join us as we explore the fascinating world of kitchen gadgets and tools, from revolutionary new designs to those quirky, must-have items you never knew you needed. We&#x27;ll dive deep into reviews, offer practical advice on what&#x27;s worth your hard-earned cash, and help you transform your cooking experience. Each episode, we&#x27;ll uncover hidden gems that will make your time in the kitchen more enjoyable and less of a chore. Whether you&#x27;re a seasoned chef or just starting out, Kitchen Widgetry is here to equip you with the knowledge to make informed decisions. Visit us at https://kitchenwidgetry.com for more tips and to explore our featured widgets. Get ready to discover the perfect slicer and elevate your culinary adventures!</description>
+    <language>en-us</language>
+    <itunes:author>Kitchen Widgetry Podcast</itunes:author>
+    <itunes:summary>Welcome to Kitchen Widgetry, your ultimate guide for all things culinary innovation! Are you tired of battling your way through meal prep with dull knives? Do you dream of a kitchen that&#x27;s both functional and fun? Then you&#x27;ve found your tribe! Join us as we explore the fascinating world of kitchen gadgets and tools, from revolutionary new designs to those quirky, must-have items you never knew you needed. We&#x27;ll dive deep into reviews, offer practical advice on what&#x27;s worth your hard-earned cash, and help you transform your cooking experience. Each episode, we&#x27;ll uncover hidden gems that will make your time in the kitchen more enjoyable and less of a chore. Whether you&#x27;re a seasoned chef or just starting out, Kitchen Widgetry is here to equip you with the knowledge to make informed decisions. Visit us at https://kitchenwidgetry.com for more tips and to explore our featured widgets. Get ready to discover the perfect slicer and elevate your culinary adventures!</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/kitchenwidgetry/cover.jpg"/>
+    <image><url>https://vidcogroup2020-bit.github.io/podcasts/kitchenwidgetry/cover.jpg</url><title>Kitchen Widgetry Podcast</title><link>https://kitchenwidgetry.com</link></image>
+    <item>
+      <title>Unveiling the Best Garlic Presses Ever</title>
+      <description>Tired of struggling with garlic prep? We&#x27;re diving deep into the world of garlic presses! From revolutionary designs to time-tested classics, we&#x27;ll help you find the perfect gadget for effortless mincing. Say goodbye to sticky fingers and hello to perfectly prepped garlic for all your culinary creations. Discover your new favorite tool at https://kitchenwidgetry.com.</description>
+      <link>https://kitchenwidgetry.com</link>
+      <guid isPermaLink="false">kitchenwidgetry-ep1</guid>
+      <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/kitchenwidgetry/ep1.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Tired of struggling with garlic prep? We&#x27;re diving deep into the world of garlic presses! From revolutionary designs to time-tested classics, we&#x27;ll help you find the perfect gadget for effortless mincing. Say goodbye to sticky fingers and hello to perfectly prepped garlic for all your culinary creations. Discover your new favorite tool at https://kitchenwidgetry.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Must-Have Avocado Tools for Every Kitchen</title>
+      <description>Avocado lovers, unite! This episode is all about the essential tools that make prepping and enjoying your favorite green fruit a breeze. We&#x27;ll explore slicers, pitters, and even a few surprising gadgets that will elevate your avocado game. Get ready for perfectly sliced avocado toast and creamy guacamole every time. Find these must-haves and more at https://kitchenwidgetry.com.</description>
+      <link>https://kitchenwidgetry.com</link>
+      <guid isPermaLink="false">kitchenwidgetry-ep2</guid>
+      <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/kitchenwidgetry/ep2.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Avocado lovers, unite! This episode is all about the essential tools that make prepping and enjoying your favorite green fruit a breeze. We&#x27;ll explore slicers, pitters, and even a few surprising gadgets that will elevate your avocado game. Get ready for perfectly sliced avocado toast and creamy guacamole every time. Find these must-haves and more at https://kitchenwidgetry.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Smart Gadgets That Will Transform Your Baking</title>
+      <description>Baking just got a whole lot easier and more fun! We&#x27;re showcasing innovative kitchen widgets designed to streamline your baking process, from measuring ingredients precisely to achieving perfect textures. Learn about tools that take the guesswork out of baking and help you create bakery-quality treats at home. Explore these game-changers and more at https://kitchenwidgetry.com.</description>
+      <link>https://kitchenwidgetry.com</link>
+      <guid isPermaLink="false">kitchenwidgetry-ep3</guid>
+      <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/kitchenwidgetry/ep3.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Baking just got a whole lot easier and more fun! We&#x27;re showcasing innovative kitchen widgets designed to streamline your baking process, from measuring ingredients precisely to achieving perfect textures. Learn about tools that take the guesswork out of baking and help you create bakery-quality treats at home. Explore these game-changers and more at https://kitchenwidgetry.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+  </channel>
+</rss>

@@ -6,39 +6,70 @@
     <description>Welcome to My Home Espresso, your go-to podcast for all things home coffee and espresso! Whether you&#x27;re just starting your journey into crafting killer coffee or you&#x27;re a seasoned home barista looking to refine your skills, we&#x27;re here to guide you. Join us as we dive deep into the world of beans, share tips for perfecting your pour-over, and explore the joy of the morning cup. We believe that great coffee shouldn&#x27;t be intimidating, and we&#x27;re passionate about helping you unlock your inner barista. Tune in for weekly episodes packed with practical advice, inspiring stories, and a whole lot of coffee love. Get ready to elevate your home coffee game with My Home Espresso! We&#x27;ll be covering everything from choosing the right equipment to troubleshooting common issues. Our goal is to make home espresso accessible and enjoyable for everyone, so you can consistently create barista-quality drinks. Visit us at https://myhomeespresso.com for more resources and community discussions. Let&#x27;s get brewing and discover your perfect cup!</description>
     <language>en-us</language>
     <itunes:author>My Home Espresso Podcast</itunes:author>
+    <itunes:owner><itunes:name>Editorial Team</itunes:name><itunes:email>bachvelo@gmail.com</itunes:email></itunes:owner>
     <itunes:summary>Welcome to My Home Espresso, your go-to podcast for all things home coffee and espresso! Whether you&#x27;re just starting your journey into crafting killer coffee or you&#x27;re a seasoned home barista looking to refine your skills, we&#x27;re here to guide you. Join us as we dive deep into the world of beans, share tips for perfecting your pour-over, and explore the joy of the morning cup. We believe that great coffee shouldn&#x27;t be intimidating, and we&#x27;re passionate about helping you unlock your inner barista. Tune in for weekly episodes packed with practical advice, inspiring stories, and a whole lot of coffee love. Get ready to elevate your home coffee game with My Home Espresso! We&#x27;ll be covering everything from choosing the right equipment to troubleshooting common issues. Our goal is to make home espresso accessible and enjoyable for everyone, so you can consistently create barista-quality drinks. Visit us at https://myhomeespresso.com for more resources and community discussions. Let&#x27;s get brewing and discover your perfect cup!</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/cover.jpg"/>
     <image><url>https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/cover.jpg</url><title>My Home Espresso Podcast</title><link>https://myhomeespresso.com</link></image>
     <item>
-      <title>Dialing In Your First Espresso Shot: A Beginner&#x27;s Guide</title>
-      <description>Welcome to My Home Espresso! This episode is all about getting that perfect first shot. We&#x27;ll break down the essential steps, from understanding your grinder to tamping technique. Learn how to troubleshoot common issues and start your espresso journey with confidence.  Discover more tips and resources at https://myhomeespresso.com. Get ready to brew like a pro!</description>
+      <title>Your First Espresso Machine: What to Know</title>
+      <description>Dreaming of cafe-quality shots at home? This episode breaks down the essential considerations for choosing your very first espresso machine. We&#x27;ll cover budget, types of machines, and what features really matter for beginners. Get ready to make delicious coffee without the overwhelm. Visit us at https://myhomeespresso.com for more tips and reviews.</description>
       <link>https://myhomeespresso.com</link>
       <guid isPermaLink="false">myhomeespresso-ep1</guid>
       <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/ep1.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Welcome to My Home Espresso! This episode is all about getting that perfect first shot. We&#x27;ll break down the essential steps, from understanding your grinder to tamping technique. Learn how to troubleshoot common issues and start your espresso journey with confidence.  Discover more tips and resources at https://myhomeespresso.com. Get ready to brew like a pro!</itunes:summary>
+      <itunes:summary>Dreaming of cafe-quality shots at home? This episode breaks down the essential considerations for choosing your very first espresso machine. We&#x27;ll cover budget, types of machines, and what features really matter for beginners. Get ready to make delicious coffee without the overwhelm. Visit us at https://myhomeespresso.com for more tips and reviews.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Grinder 101: The Secret to Delicious Home Espresso</title>
-      <description>Your grinder is the unsung hero of home espresso! In this episode, we dive deep into why grinder quality matters and what to look for. We&#x27;ll discuss burr types, grind consistency, and how to find the right grinder for your budget.  Unlock the potential of your beans and elevate your coffee game.  Find our recommendations at https://myhomeespresso.com.</description>
+      <title>Dialing In Your Espresso: The Perfect Shot</title>
+      <description>Achieving that elusive perfect espresso shot can feel like magic, but it&#x27;s science! We&#x27;re diving deep into &#x27;dialing in,&#x27; explaining grind size, dose, and yield. Learn how to troubleshoot common issues like sour or bitter shots and consistently craft delicious espresso. Discover more at https://myhomeespresso.com.</description>
       <link>https://myhomeespresso.com</link>
       <guid isPermaLink="false">myhomeespresso-ep2</guid>
       <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/ep2.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Your grinder is the unsung hero of home espresso! In this episode, we dive deep into why grinder quality matters and what to look for. We&#x27;ll discuss burr types, grind consistency, and how to find the right grinder for your budget.  Unlock the potential of your beans and elevate your coffee game.  Find our recommendations at https://myhomeespresso.com.</itunes:summary>
+      <itunes:summary>Achieving that elusive perfect espresso shot can feel like magic, but it&#x27;s science! We&#x27;re diving deep into &#x27;dialing in,&#x27; explaining grind size, dose, and yield. Learn how to troubleshoot common issues like sour or bitter shots and consistently craft delicious espresso. Discover more at https://myhomeespresso.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Milk Steaming Mastery: Crafting Creamy Lattes and Cappuccinos</title>
-      <description>Dreaming of cafe-quality lattes and cappuccinos at home? This episode is your guide to milk steaming perfection! We&#x27;ll cover the art of frothing, techniques for silky microfoam, and how to achieve that beautiful latte art swirl.  Say goodbye to bubbly milk and hello to delicious creations.  Explore our reviews and guides at https://myhomeespresso.com.</description>
+      <title>Grinders: The Unsung Hero of Home Espresso</title>
+      <description>Think your espresso machine is everything? Think again! Your grinder plays a massive role in the final taste of your coffee. We&#x27;ll explore different grinder types, burr vs. blade, and why investing in a quality grinder is crucial for great home espresso. Find your perfect match at https://myhomeespresso.com.</description>
       <link>https://myhomeespresso.com</link>
       <guid isPermaLink="false">myhomeespresso-ep3</guid>
       <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/ep3.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Dreaming of cafe-quality lattes and cappuccinos at home? This episode is your guide to milk steaming perfection! We&#x27;ll cover the art of frothing, techniques for silky microfoam, and how to achieve that beautiful latte art swirl.  Say goodbye to bubbly milk and hello to delicious creations.  Explore our reviews and guides at https://myhomeespresso.com.</itunes:summary>
+      <itunes:summary>Think your espresso machine is everything? Think again! Your grinder plays a massive role in the final taste of your coffee. We&#x27;ll explore different grinder types, burr vs. blade, and why investing in a quality grinder is crucial for great home espresso. Find your perfect match at https://myhomeespresso.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Milk Steaming Secrets for Latte Art Beginners</title>
+      <description>Want to impress your friends with beautiful latte art? It all starts with perfectly steamed milk! This episode demystifies the process, covering techniques for creating silky microfoam that&#x27;s ideal for those first latte art attempts. Get ready to elevate your milk-based drinks. Learn more at https://myhomeespresso.com.</description>
+      <link>https://myhomeespresso.com</link>
+      <guid isPermaLink="false">myhomeespresso-ep4</guid>
+      <pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/ep4.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Want to impress your friends with beautiful latte art? It all starts with perfectly steamed milk! This episode demystifies the process, covering techniques for creating silky microfoam that&#x27;s ideal for those first latte art attempts. Get ready to elevate your milk-based drinks. Learn more at https://myhomeespresso.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Beyond the Shot: Exploring Espresso Drinks</title>
+      <description>Once you&#x27;ve mastered the espresso shot, the world of coffee drinks opens up! We&#x27;ll explore popular classics like cappuccinos, americanos, and macchiatos, plus some fun variations. Discover how to build these drinks at home and expand your coffee repertoire. Find inspiration at https://myhomeespresso.com.</description>
+      <link>https://myhomeespresso.com</link>
+      <guid isPermaLink="false">myhomeespresso-ep5</guid>
+      <pubDate>Wed, 24 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/ep5.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Once you&#x27;ve mastered the espresso shot, the world of coffee drinks opens up! We&#x27;ll explore popular classics like cappuccinos, americanos, and macchiatos, plus some fun variations. Discover how to build these drinks at home and expand your coffee repertoire. Find inspiration at https://myhomeespresso.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Maintaining Your Espresso Machine for Longevity</title>
+      <description>Your espresso machine is an investment, and keeping it clean and well-maintained is key to its longevity and the quality of your coffee. We&#x27;ll cover essential cleaning routines, descaling, and simple maintenance tips to ensure your machine performs beautifully for years to come. Visit https://myhomeespresso.com for guides.</description>
+      <link>https://myhomeespresso.com</link>
+      <guid isPermaLink="false">myhomeespresso-ep6</guid>
+      <pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/myhomeespresso/ep6.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Your espresso machine is an investment, and keeping it clean and well-maintained is key to its longevity and the quality of your coffee. We&#x27;ll cover essential cleaning routines, descaling, and simple maintenance tips to ensure your machine performs beautifully for years to come. Visit https://myhomeespresso.com for guides.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
   </channel>

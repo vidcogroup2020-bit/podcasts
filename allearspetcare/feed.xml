@@ -6,39 +6,70 @@
     <description>Allearspetcare podcast about general. Visit https://allearspetcare.com.</description>
     <language>en-us</language>
     <itunes:author>Allearspetcare Podcast</itunes:author>
+    <itunes:owner><itunes:name>Editorial Team</itunes:name><itunes:email>bachvelo@gmail.com</itunes:email></itunes:owner>
     <itunes:summary>Allearspetcare podcast about general. Visit https://allearspetcare.com.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/cover.jpg"/>
     <image><url>https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/cover.jpg</url><title>Allearspetcare Podcast</title><link>https://allearspetcare.com</link></image>
     <item>
-      <title>Happy Paws, Happy Life: Essential Pet Care Tips</title>
-      <description>Welcome to Allearspetcare! This episode is packed with must-know advice for keeping your furry friends healthy and joyful. We&#x27;ll cover everything from nutrition basics to the importance of regular vet visits, ensuring your pet thrives. Discover simple yet effective ways to enhance your pet&#x27;s well-being and strengthen your bond. For more expert advice and products, visit us at https://allearspetcare.com. Let&#x27;s make every day a great day for your pet!</description>
+      <title>Puppy Power: Bringing Home Your New Furry Friend</title>
+      <description>Congratulations on your new puppy! This episode is packed with essential tips for making the transition smooth for both you and your little one. We&#x27;ll cover house training, socialization, nutrition basics, and how to get started with a vet visit. Remember, a happy puppy makes for a happy home. Find more helpful resources at https://allearspetcare.com and get ready for years of joy and companionship!</description>
       <link>https://allearspetcare.com</link>
       <guid isPermaLink="false">allearspetcare-ep1</guid>
       <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/ep1.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Welcome to Allearspetcare! This episode is packed with must-know advice for keeping your furry friends healthy and joyful. We&#x27;ll cover everything from nutrition basics to the importance of regular vet visits, ensuring your pet thrives. Discover simple yet effective ways to enhance your pet&#x27;s well-being and strengthen your bond. For more expert advice and products, visit us at https://allearspetcare.com. Let&#x27;s make every day a great day for your pet!</itunes:summary>
+      <itunes:summary>Congratulations on your new puppy! This episode is packed with essential tips for making the transition smooth for both you and your little one. We&#x27;ll cover house training, socialization, nutrition basics, and how to get started with a vet visit. Remember, a happy puppy makes for a happy home. Find more helpful resources at https://allearspetcare.com and get ready for years of joy and companionship!</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Decoding Doggy &amp; Kitty Behavior: Understanding Your Pet</title>
-      <description>Ever wondered what your dog is trying to tell you with that wagging tail or your cat with that slow blink? This Allearspetcare episode dives into common pet behaviors, helping you understand their needs and emotions better. Learn how to interpret their signals and respond effectively, fostering a deeper connection. We&#x27;ll share insights to build trust and harmony in your home. Explore more resources at https://allearspetcare.com. Let&#x27;s decode your pet&#x27;s world together!</description>
+      <title>Senior Pet Care: Keeping Your Golden Years Golden</title>
+      <description>Our older pets deserve extra love and attention. Join us as we discuss common signs of aging, dietary adjustments, exercise modifications, and recognizing when to seek veterinary advice. We&#x27;ll share strategies to ensure your senior companion remains comfortable, happy, and engaged throughout their golden years. For comprehensive advice and support, visit https://allearspetcare.com and give your cherished pet the best care possible.</description>
       <link>https://allearspetcare.com</link>
       <guid isPermaLink="false">allearspetcare-ep2</guid>
       <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/ep2.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Ever wondered what your dog is trying to tell you with that wagging tail or your cat with that slow blink? This Allearspetcare episode dives into common pet behaviors, helping you understand their needs and emotions better. Learn how to interpret their signals and respond effectively, fostering a deeper connection. We&#x27;ll share insights to build trust and harmony in your home. Explore more resources at https://allearspetcare.com. Let&#x27;s decode your pet&#x27;s world together!</itunes:summary>
+      <itunes:summary>Our older pets deserve extra love and attention. Join us as we discuss common signs of aging, dietary adjustments, exercise modifications, and recognizing when to seek veterinary advice. We&#x27;ll share strategies to ensure your senior companion remains comfortable, happy, and engaged throughout their golden years. For comprehensive advice and support, visit https://allearspetcare.com and give your cherished pet the best care possible.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Choosing the Right Pet: A Guide for New Owners</title>
-      <description>Thinking about welcoming a new companion into your life? Allearspetcare is here to guide you! This episode explores the exciting journey of choosing the perfect pet for your lifestyle. We&#x27;ll discuss different species, breeds, and temperaments, helping you make an informed decision. Consider factors like time commitment, living space, and family dynamics. Find helpful resources and supplies at https://allearspetcare.com. Let&#x27;s find your ideal furry, feathered, or scaly friend!</description>
+      <title>Nutrition Nuggets: Fueling Your Pet for a Healthy Life</title>
+      <description>What you feed your pet truly matters! This episode dives into the world of pet nutrition, exploring the differences between various food types, understanding ingredient labels, and identifying your pet&#x27;s specific needs. We&#x27;ll help you make informed choices to support their energy levels, coat health, and overall well-being. Discover more expert advice at https://allearspetcare.com and ensure your pet is eating right!</description>
       <link>https://allearspetcare.com</link>
       <guid isPermaLink="false">allearspetcare-ep3</guid>
       <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/ep3.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Thinking about welcoming a new companion into your life? Allearspetcare is here to guide you! This episode explores the exciting journey of choosing the perfect pet for your lifestyle. We&#x27;ll discuss different species, breeds, and temperaments, helping you make an informed decision. Consider factors like time commitment, living space, and family dynamics. Find helpful resources and supplies at https://allearspetcare.com. Let&#x27;s find your ideal furry, feathered, or scaly friend!</itunes:summary>
+      <itunes:summary>What you feed your pet truly matters! This episode dives into the world of pet nutrition, exploring the differences between various food types, understanding ingredient labels, and identifying your pet&#x27;s specific needs. We&#x27;ll help you make informed choices to support their energy levels, coat health, and overall well-being. Discover more expert advice at https://allearspetcare.com and ensure your pet is eating right!</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Behavioral Breakthroughs: Understanding Common Pet Habits</title>
+      <description>Ever wonder why your dog barks incessantly or your cat scratches furniture? We&#x27;re exploring common pet behaviors and offering practical solutions. Learn about positive reinforcement techniques, identifying triggers for anxiety or aggression, and fostering a harmonious relationship with your furry family members. Your journey to a well-behaved pet starts here. Visit https://allearspetcare.com for more helpful guides and expert tips.</description>
+      <link>https://allearspetcare.com</link>
+      <guid isPermaLink="false">allearspetcare-ep4</guid>
+      <pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/ep4.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Ever wonder why your dog barks incessantly or your cat scratches furniture? We&#x27;re exploring common pet behaviors and offering practical solutions. Learn about positive reinforcement techniques, identifying triggers for anxiety or aggression, and fostering a harmonious relationship with your furry family members. Your journey to a well-behaved pet starts here. Visit https://allearspetcare.com for more helpful guides and expert tips.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Playtime Pals: The Importance of Exercise and Enrichment</title>
+      <description>Play isn&#x27;t just fun, it&#x27;s crucial for your pet&#x27;s physical and mental health! This episode highlights the benefits of regular exercise and engaging enrichment activities for dogs and cats of all ages. We&#x27;ll share ideas for interactive toys, training games, and outdoor adventures. Keep your pet stimulated and happy! Explore a world of pet wellness at https://allearspetcare.com and make playtime count.</description>
+      <link>https://allearspetcare.com</link>
+      <guid isPermaLink="false">allearspetcare-ep5</guid>
+      <pubDate>Wed, 24 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/ep5.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Play isn&#x27;t just fun, it&#x27;s crucial for your pet&#x27;s physical and mental health! This episode highlights the benefits of regular exercise and engaging enrichment activities for dogs and cats of all ages. We&#x27;ll share ideas for interactive toys, training games, and outdoor adventures. Keep your pet stimulated and happy! Explore a world of pet wellness at https://allearspetcare.com and make playtime count.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Seasonal Smarts: Pet Safety Through the Year</title>
+      <description>The seasons change, and so do potential risks for our pets. This episode covers essential safety tips for hot summers, chilly winters, and everything in between. Learn about heatstroke prevention, holiday hazards, tick and flea control, and keeping your furry friends safe and sound all year long. For year-round pet wellness, check out https://allearspetcare.com and be prepared for every season.</description>
+      <link>https://allearspetcare.com</link>
+      <guid isPermaLink="false">allearspetcare-ep6</guid>
+      <pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/allearspetcare/ep6.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>The seasons change, and so do potential risks for our pets. This episode covers essential safety tips for hot summers, chilly winters, and everything in between. Learn about heatstroke prevention, holiday hazards, tick and flea control, and keeping your furry friends safe and sound all year long. For year-round pet wellness, check out https://allearspetcare.com and be prepared for every season.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
   </channel>

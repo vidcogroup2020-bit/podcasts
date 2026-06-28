@@ -6,39 +6,70 @@
     <description>Welcome to Nvidia Review, your go-to source for all things Nvidia graphics cards and GPU deep dives! Whether you&#x27;re a seasoned gamer looking for the absolute best or a creative professional needing serious horsepower, we&#x27;re here to help you navigate the complex world of GPUs. Join us as we break down the latest releases, uncover hidden gems, and provide honest, insightful analysis to help you make informed decisions. Get ready for in-depth benchmarks that go beyond the specs, exploring real-world performance and what it means for your setup. This is Nvidia Review. We aim to be your trusted guide, offering practical advice for every budget and use case. From gaming benchmarks that push the limits to creative application performance, we cover it all. Tune in to Nvidia Review for the latest news on the GPU market, and discover how Nvidia&#x27;s technology can elevate your experience. Visit us at https://nvidiareview.com for more and join our community of graphics card enthusiasts. Let&#x27;s get you the GPU that&#x27;s perfect for you, with confidence and clarity.</description>
     <language>en-us</language>
     <itunes:author>Nvidia Review Podcast</itunes:author>
+    <itunes:owner><itunes:name>Editorial Team</itunes:name><itunes:email>bachvelo@gmail.com</itunes:email></itunes:owner>
     <itunes:summary>Welcome to Nvidia Review, your go-to source for all things Nvidia graphics cards and GPU deep dives! Whether you&#x27;re a seasoned gamer looking for the absolute best or a creative professional needing serious horsepower, we&#x27;re here to help you navigate the complex world of GPUs. Join us as we break down the latest releases, uncover hidden gems, and provide honest, insightful analysis to help you make informed decisions. Get ready for in-depth benchmarks that go beyond the specs, exploring real-world performance and what it means for your setup. This is Nvidia Review. We aim to be your trusted guide, offering practical advice for every budget and use case. From gaming benchmarks that push the limits to creative application performance, we cover it all. Tune in to Nvidia Review for the latest news on the GPU market, and discover how Nvidia&#x27;s technology can elevate your experience. Visit us at https://nvidiareview.com for more and join our community of graphics card enthusiasts. Let&#x27;s get you the GPU that&#x27;s perfect for you, with confidence and clarity.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/cover.jpg"/>
     <image><url>https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/cover.jpg</url><title>Nvidia Review Podcast</title><link>https://nvidiareview.com</link></image>
     <item>
-      <title>RTX 4070 Ti SUPER: The Sweet Spot Found?</title>
-      <description>We dive deep into the brand-new RTX 4070 Ti SUPER! Is this the ultimate 1440p powerhouse or a 4K contender? We&#x27;ll break down performance, features, and pricing, helping you decide if it&#x27;s worth the upgrade. Don&#x27;t miss our in-depth benchmarks and honest opinions. Get all the details at https://nvidiareview.com.</description>
+      <title>RTX 4080 SUPER: Is It Worth The Upgrade?</title>
+      <description>Welcome back to Nvidia Review! This episode dives deep into the much-anticipated RTX 4080 SUPER. We&#x27;ll dissect its performance benchmarks, explore its gaming prowess, and see if it justifies the price tag compared to its predecessor and competitors. Find out if this beast deserves a spot in your rig. Visit us at https://nvidiareview.com for more detailed reviews and comparisons.</description>
       <link>https://nvidiareview.com</link>
       <guid isPermaLink="false">nvidiareview-ep1</guid>
       <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep1.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>We dive deep into the brand-new RTX 4070 Ti SUPER! Is this the ultimate 1440p powerhouse or a 4K contender? We&#x27;ll break down performance, features, and pricing, helping you decide if it&#x27;s worth the upgrade. Don&#x27;t miss our in-depth benchmarks and honest opinions. Get all the details at https://nvidiareview.com.</itunes:summary>
+      <itunes:summary>Welcome back to Nvidia Review! This episode dives deep into the much-anticipated RTX 4080 SUPER. We&#x27;ll dissect its performance benchmarks, explore its gaming prowess, and see if it justifies the price tag compared to its predecessor and competitors. Find out if this beast deserves a spot in your rig. Visit us at https://nvidiareview.com for more detailed reviews and comparisons.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Budget Gaming Gold: RTX 4060 Performance Tested</title>
-      <description>Looking for great performance without breaking the bank? We put the Nvidia RTX 4060 through its paces in the latest AAA titles. Discover its frame rates, power efficiency, and if it&#x27;s the best value GPU for budget-conscious gamers. Find out if this card is your next gaming companion. Learn more at https://nvidiareview.com.</description>
+      <title>Budget Gaming GPU Showdown: RTX 4060 vs. RX 7600</title>
+      <description>Looking for great gaming performance without breaking the bank? This episode pits Nvidia&#x27;s RTX 4060 against AMD&#x27;s RX 7600. We&#x27;ll compare frame rates in popular titles, analyze power efficiency, and discuss features like DLSS and FSR. Decide which budget-friendly GPU reigns supreme for your gaming needs. Get the full breakdown at https://nvidiareview.com.</description>
       <link>https://nvidiareview.com</link>
       <guid isPermaLink="false">nvidiareview-ep2</guid>
       <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep2.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Looking for great performance without breaking the bank? We put the Nvidia RTX 4060 through its paces in the latest AAA titles. Discover its frame rates, power efficiency, and if it&#x27;s the best value GPU for budget-conscious gamers. Find out if this card is your next gaming companion. Learn more at https://nvidiareview.com.</itunes:summary>
+      <itunes:summary>Looking for great gaming performance without breaking the bank? This episode pits Nvidia&#x27;s RTX 4060 against AMD&#x27;s RX 7600. We&#x27;ll compare frame rates in popular titles, analyze power efficiency, and discuss features like DLSS and FSR. Decide which budget-friendly GPU reigns supreme for your gaming needs. Get the full breakdown at https://nvidiareview.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Unlocking Ray Tracing: RTX 40 Series Power</title>
-      <description>Experience gaming like never before with real-time ray tracing! We explore how the Nvidia RTX 40 series handles this demanding technology across various games. See the visual difference, understand the performance impact, and discover the best GPUs for immersive ray tracing. Your definitive guide awaits at https://nvidiareview.com.</description>
+      <title>Unlocking Max Settings: RTX 4090 Real-World Gaming Tests</title>
+      <description>Join us as we push the absolute limits with the Nvidia RTX 4090. This episode focuses on real-world gaming scenarios, testing ultra settings, ray tracing, and high resolutions. Discover what it takes to truly experience next-gen graphics and whether this flagship card is the ultimate gaming investment. All the data you need is at https://nvidiareview.com.</description>
       <link>https://nvidiareview.com</link>
       <guid isPermaLink="false">nvidiareview-ep3</guid>
       <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep3.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Experience gaming like never before with real-time ray tracing! We explore how the Nvidia RTX 40 series handles this demanding technology across various games. See the visual difference, understand the performance impact, and discover the best GPUs for immersive ray tracing. Your definitive guide awaits at https://nvidiareview.com.</itunes:summary>
+      <itunes:summary>Join us as we push the absolute limits with the Nvidia RTX 4090. This episode focuses on real-world gaming scenarios, testing ultra settings, ray tracing, and high resolutions. Discover what it takes to truly experience next-gen graphics and whether this flagship card is the ultimate gaming investment. All the data you need is at https://nvidiareview.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Creator&#x27;s Dream Card? RTX 4070 SUPER for Content Creation</title>
+      <description>Beyond gaming, Nvidia GPUs are powerhouses for creators. In this episode, we evaluate the RTX 4070 SUPER specifically for content creation tasks like video editing, 3D rendering, and graphic design. We&#x27;ll explore its performance in popular creative software and assess its value for professionals. Learn more at https://nvidiareview.com.</description>
+      <link>https://nvidiareview.com</link>
+      <guid isPermaLink="false">nvidiareview-ep4</guid>
+      <pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep4.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Beyond gaming, Nvidia GPUs are powerhouses for creators. In this episode, we evaluate the RTX 4070 SUPER specifically for content creation tasks like video editing, 3D rendering, and graphic design. We&#x27;ll explore its performance in popular creative software and assess its value for professionals. Learn more at https://nvidiareview.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Nvidia DLSS 3.5 Explained: Ray Reconstruction and Beyond</title>
+      <description>Nvidia&#x27;s Deep Learning Super Sampling (DLSS) continues to evolve. This episode breaks down the latest DLSS 3.5, focusing on the revolutionary Ray Reconstruction technology. We&#x27;ll explain how it enhances ray tracing visuals and boosts performance across a range of games. Understand the future of graphics enhancement by visiting https://nvidiareview.com.</description>
+      <link>https://nvidiareview.com</link>
+      <guid isPermaLink="false">nvidiareview-ep5</guid>
+      <pubDate>Wed, 24 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep5.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Nvidia&#x27;s Deep Learning Super Sampling (DLSS) continues to evolve. This episode breaks down the latest DLSS 3.5, focusing on the revolutionary Ray Reconstruction technology. We&#x27;ll explain how it enhances ray tracing visuals and boosts performance across a range of games. Understand the future of graphics enhancement by visiting https://nvidiareview.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>RTX 40 Series Laptop GPUs: Performance on the Go</title>
+      <description>Gaming and creation aren&#x27;t just for desktops! This episode explores the performance of Nvidia&#x27;s RTX 40 series laptop GPUs. We&#x27;ll compare different mobile chipsets, discuss cooling solutions, and review gaming benchmarks in portable form factors. Find out which laptop GPU delivers the best mobile experience. Detailed comparisons are available at https://nvidiareview.com.</description>
+      <link>https://nvidiareview.com</link>
+      <guid isPermaLink="false">nvidiareview-ep6</guid>
+      <pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/nvidiareview/ep6.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Gaming and creation aren&#x27;t just for desktops! This episode explores the performance of Nvidia&#x27;s RTX 40 series laptop GPUs. We&#x27;ll compare different mobile chipsets, discuss cooling solutions, and review gaming benchmarks in portable form factors. Find out which laptop GPU delivers the best mobile experience. Detailed comparisons are available at https://nvidiareview.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
   </channel>

@@ -6,39 +6,70 @@
     <description>Welcome to PC Gaming Universe, your one-stop shop for all things PC gaming hardware and setups! Are you dreaming of that perfect battlestation? Constantly on the hunt for the latest graphics cards? We&#x27;re here to guide you through the thrilling world of PC gaming gear, from whisper-quiet mice to ergonomic chairs. Each episode, we dive deep into reviews, benchmarks, and the hottest trends, helping you make informed decisions to elevate your gaming experience. Whether you&#x27;re a seasoned enthusiast or just starting your PC gaming journey, you&#x27;ll find invaluable advice to build, upgrade, and optimize your rig. Join us as we explore the boundless possibilities within the PC Gaming Universe. Get ready to discover your next favorite peripheral! We&#x27;ll be covering everything from immersive headsets to blazing-fast SSDs and the sleekest cases that house your powerful components. Plus, we&#x27;ll share inspiration for dream setups and discuss how to achieve that perfect balance of performance and aesthetics. Don&#x27;t miss out on our in-depth analysis of new releases and long-standing favorites. Tune in to PC Gaming Universe and let us help you build the PC of your dreams. Find more resources and connect with us at https://pcgaminguniverse.com.</description>
     <language>en-us</language>
     <itunes:author>PC Gaming Universe Podcast</itunes:author>
+    <itunes:owner><itunes:name>Editorial Team</itunes:name><itunes:email>bachvelo@gmail.com</itunes:email></itunes:owner>
     <itunes:summary>Welcome to PC Gaming Universe, your one-stop shop for all things PC gaming hardware and setups! Are you dreaming of that perfect battlestation? Constantly on the hunt for the latest graphics cards? We&#x27;re here to guide you through the thrilling world of PC gaming gear, from whisper-quiet mice to ergonomic chairs. Each episode, we dive deep into reviews, benchmarks, and the hottest trends, helping you make informed decisions to elevate your gaming experience. Whether you&#x27;re a seasoned enthusiast or just starting your PC gaming journey, you&#x27;ll find invaluable advice to build, upgrade, and optimize your rig. Join us as we explore the boundless possibilities within the PC Gaming Universe. Get ready to discover your next favorite peripheral! We&#x27;ll be covering everything from immersive headsets to blazing-fast SSDs and the sleekest cases that house your powerful components. Plus, we&#x27;ll share inspiration for dream setups and discuss how to achieve that perfect balance of performance and aesthetics. Don&#x27;t miss out on our in-depth analysis of new releases and long-standing favorites. Tune in to PC Gaming Universe and let us help you build the PC of your dreams. Find more resources and connect with us at https://pcgaminguniverse.com.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/cover.jpg"/>
     <image><url>https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/cover.jpg</url><title>PC Gaming Universe Podcast</title><link>https://pcgaminguniverse.com</link></image>
     <item>
-      <title>Ergonomic Essentials: Build a Comfortable Gaming Rig</title>
-      <description>Tired of aches and pains during long gaming sessions? This episode dives deep into ergonomic essentials for your PC gaming setup. We&#x27;ll explore comfortable chairs, desk height adjustments, keyboard and mouse positioning, and even monitor placement to ensure your rig is as kind to your body as it is powerful.  Learn how to prevent strain and maximize your gaming endurance. Visit us at pcgaminguniverse.com for more tips and reviews.</description>
+      <title>The Ultimate Gaming Keyboard Buying Guide</title>
+      <description>Are you drowning in a sea of mechanical switches and RGB lighting? This episode breaks down the best gaming keyboards on the market, from tactile to linear and everything in between. We&#x27;ll help you find the perfect typing companion for your gaming adventures.  Find more tips and reviews at https://pcgaminguniverse.com.</description>
       <link>https://pcgaminguniverse.com</link>
       <guid isPermaLink="false">pcgaminguniverse-ep1</guid>
       <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/ep1.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Tired of aches and pains during long gaming sessions? This episode dives deep into ergonomic essentials for your PC gaming setup. We&#x27;ll explore comfortable chairs, desk height adjustments, keyboard and mouse positioning, and even monitor placement to ensure your rig is as kind to your body as it is powerful.  Learn how to prevent strain and maximize your gaming endurance. Visit us at pcgaminguniverse.com for more tips and reviews.</itunes:summary>
+      <itunes:summary>Are you drowning in a sea of mechanical switches and RGB lighting? This episode breaks down the best gaming keyboards on the market, from tactile to linear and everything in between. We&#x27;ll help you find the perfect typing companion for your gaming adventures.  Find more tips and reviews at https://pcgaminguniverse.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>RGB Overload: Mastering Your Gaming Rig&#x27;s Aesthetics</title>
-      <description>Ready to make your gaming rig truly shine? This episode is all about RGB lighting! We&#x27;ll discuss the latest RGB components, software synchronization for seamless effects, and how to strike the perfect balance between vibrant colors and a cohesive look.  From subtle accents to full-blown light shows, learn how to customize your setup and create an immersive visual experience. Find inspiration and product recommendations at pcgaminguniverse.com.</description>
+      <title>Mouse Mastery: Finding Your Perfect Gaming Grip</title>
+      <description>Your mouse is your digital extension. Learn how to choose the right one based on your grip style, sensor accuracy, and button layout. We&#x27;ll cover DPI, polling rates, and the pros and cons of wireless versus wired. Elevate your aiming game and discover your ideal pointer. More insights await at https://pcgaminguniverse.com.</description>
       <link>https://pcgaminguniverse.com</link>
       <guid isPermaLink="false">pcgaminguniverse-ep2</guid>
       <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/ep2.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Ready to make your gaming rig truly shine? This episode is all about RGB lighting! We&#x27;ll discuss the latest RGB components, software synchronization for seamless effects, and how to strike the perfect balance between vibrant colors and a cohesive look.  From subtle accents to full-blown light shows, learn how to customize your setup and create an immersive visual experience. Find inspiration and product recommendations at pcgaminguniverse.com.</itunes:summary>
+      <itunes:summary>Your mouse is your digital extension. Learn how to choose the right one based on your grip style, sensor accuracy, and button layout. We&#x27;ll cover DPI, polling rates, and the pros and cons of wireless versus wired. Elevate your aiming game and discover your ideal pointer. More insights await at https://pcgaminguniverse.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Budget Builds: Maximum FPS for Minimal Spending</title>
-      <description>Think you need to break the bank for a great PC gaming experience? Think again! This episode focuses on smart, budget-friendly PC gaming builds. We&#x27;ll cover where to save money without sacrificing performance, essential components that offer the best value, and tips for finding deals on used or older hardware. Get ready to achieve impressive frame rates without emptying your wallet. Discover more budget strategies at pcgaminguniverse.com.</description>
+      <title>Crafting Your Dream Gaming Desk Setup</title>
+      <description>It&#x27;s more than just a desk; it&#x27;s your command center. We explore ergonomic desk options, cable management solutions, and monitor arm essentials to create a comfortable and efficient gaming environment. Transform your space into a productivity and performance powerhouse. Get inspired at https://pcgaminguniverse.com.</description>
       <link>https://pcgaminguniverse.com</link>
       <guid isPermaLink="false">pcgaminguniverse-ep3</guid>
       <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/ep3.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Think you need to break the bank for a great PC gaming experience? Think again! This episode focuses on smart, budget-friendly PC gaming builds. We&#x27;ll cover where to save money without sacrificing performance, essential components that offer the best value, and tips for finding deals on used or older hardware. Get ready to achieve impressive frame rates without emptying your wallet. Discover more budget strategies at pcgaminguniverse.com.</itunes:summary>
+      <itunes:summary>It&#x27;s more than just a desk; it&#x27;s your command center. We explore ergonomic desk options, cable management solutions, and monitor arm essentials to create a comfortable and efficient gaming environment. Transform your space into a productivity and performance powerhouse. Get inspired at https://pcgaminguniverse.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Headset Havens: Immersive Audio for Gamers</title>
+      <description>Don&#x27;t miss a single footstep or dialogue cue! This episode dives deep into the world of gaming headsets, discussing surround sound technologies, microphone quality, and comfort for those marathon sessions. Hear the difference that quality audio makes. Explore your options at https://pcgaminguniverse.com.</description>
+      <link>https://pcgaminguniverse.com</link>
+      <guid isPermaLink="false">pcgaminguniverse-ep4</guid>
+      <pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/ep4.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Don&#x27;t miss a single footstep or dialogue cue! This episode dives deep into the world of gaming headsets, discussing surround sound technologies, microphone quality, and comfort for those marathon sessions. Hear the difference that quality audio makes. Explore your options at https://pcgaminguniverse.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Monitor Magic: Refresh Rates and Resolution Secrets</title>
+      <description>Unlock smoother gameplay and stunning visuals with the right monitor. We demystify refresh rates, resolution, panel types, and response times. Learn how to choose the perfect display to match your rig and your favorite games. See your games in a new light at https://pcgaminguniverse.com.</description>
+      <link>https://pcgaminguniverse.com</link>
+      <guid isPermaLink="false">pcgaminguniverse-ep5</guid>
+      <pubDate>Wed, 24 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/ep5.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Unlock smoother gameplay and stunning visuals with the right monitor. We demystify refresh rates, resolution, panel types, and response times. Learn how to choose the perfect display to match your rig and your favorite games. See your games in a new light at https://pcgaminguniverse.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Ergonomic Excellence: Gaming Comfort for Longevity</title>
+      <description>Prevent fatigue and play comfortably for hours on end. We discuss the importance of ergonomic chairs, wrist rests, and proper posture to maintain peak performance and avoid strain. Your body will thank you for investing in comfort. Find your perfect setup at https://pcgaminguniverse.com.</description>
+      <link>https://pcgaminguniverse.com</link>
+      <guid isPermaLink="false">pcgaminguniverse-ep6</guid>
+      <pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/pcgaminguniverse/ep6.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Prevent fatigue and play comfortably for hours on end. We discuss the importance of ergonomic chairs, wrist rests, and proper posture to maintain peak performance and avoid strain. Your body will thank you for investing in comfort. Find your perfect setup at https://pcgaminguniverse.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
   </channel>

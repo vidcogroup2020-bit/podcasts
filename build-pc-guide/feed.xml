@@ -6,39 +6,70 @@
     <description>Welcome to Build PC Guide, your friendly neighborhood podcast dedicated to demystifying the world of PC building! Whether you&#x27;re a complete beginner dreaming of your first custom rig or a seasoned gamer looking to upgrade, we&#x27;re here to help you navigate the exciting landscape of PC components. From graphics cards to CPUs, RAM, storage, and everything in between, we break down the jargon and offer practical, actionable advice. Join us as we explore the latest hardware trends, offer build recommendations for various budgets, and share our passion for creating the perfect PC experience. Get ready to build your dream machine with confidence! This show is all about empowering you to take control of your technology. We believe that building a PC shouldn&#x27;t be intimidating, and with the right guidance, it can be an incredibly rewarding and fun process. Learn how to troubleshoot common issues, understand compatibility, and make informed decisions that save you time and money. Visit our website at https://build-pc-guide.com for more resources and to connect with our community. Let Build PC Guide be your trusted companion on your PC building journey - you&#x27;ve got this!. Tune in for expert insights and start building your ultimate PC today! Don&#x27;t miss out on future episodes. We cover it all. Happy building!.</description>
     <language>en-us</language>
     <itunes:author>Build PC Guide Podcast</itunes:author>
+    <itunes:owner><itunes:name>Editorial Team</itunes:name><itunes:email>bachvelo@gmail.com</itunes:email></itunes:owner>
     <itunes:summary>Welcome to Build PC Guide, your friendly neighborhood podcast dedicated to demystifying the world of PC building! Whether you&#x27;re a complete beginner dreaming of your first custom rig or a seasoned gamer looking to upgrade, we&#x27;re here to help you navigate the exciting landscape of PC components. From graphics cards to CPUs, RAM, storage, and everything in between, we break down the jargon and offer practical, actionable advice. Join us as we explore the latest hardware trends, offer build recommendations for various budgets, and share our passion for creating the perfect PC experience. Get ready to build your dream machine with confidence! This show is all about empowering you to take control of your technology. We believe that building a PC shouldn&#x27;t be intimidating, and with the right guidance, it can be an incredibly rewarding and fun process. Learn how to troubleshoot common issues, understand compatibility, and make informed decisions that save you time and money. Visit our website at https://build-pc-guide.com for more resources and to connect with our community. Let Build PC Guide be your trusted companion on your PC building journey - you&#x27;ve got this!. Tune in for expert insights and start building your ultimate PC today! Don&#x27;t miss out on future episodes. We cover it all. Happy building!.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/cover.jpg"/>
     <image><url>https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/cover.jpg</url><title>Build PC Guide Podcast</title><link>https://build-pc-guide.com</link></image>
     <item>
-      <title>Your First PC Build: Demystifying the Process</title>
-      <description>Dreaming of building your own PC but feel overwhelmed? This episode breaks down the entire process from choosing parts to the final boot-up. We&#x27;ll cover essential components and offer tips for beginners.  Get all the information you need to start your PC building journey. Visit us for more detailed guides at https://build-pc-guide.com.</description>
+      <title>Choosing Your First PC Case</title>
+      <description>New to building? Don&#x27;t let the case intimidate you! We&#x27;ll break down the key factors to consider, from size and airflow to aesthetics and cable management.  Finding the right foundation is crucial for a successful build. Get started on the right foot at https://build-pc-guide.com, your ultimate PC building resource.</description>
       <link>https://build-pc-guide.com</link>
       <guid isPermaLink="false">build-pc-guide-ep1</guid>
       <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/ep1.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Dreaming of building your own PC but feel overwhelmed? This episode breaks down the entire process from choosing parts to the final boot-up. We&#x27;ll cover essential components and offer tips for beginners.  Get all the information you need to start your PC building journey. Visit us for more detailed guides at https://build-pc-guide.com.</itunes:summary>
+      <itunes:summary>New to building? Don&#x27;t let the case intimidate you! We&#x27;ll break down the key factors to consider, from size and airflow to aesthetics and cable management.  Finding the right foundation is crucial for a successful build. Get started on the right foot at https://build-pc-guide.com, your ultimate PC building resource.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Choosing the Right CPU for Your Gaming Rig</title>
-      <description>The CPU is the brain of your PC, especially for gaming! We&#x27;ll dive deep into Intel vs. AMD, core counts, clock speeds, and what specs truly matter for smooth gameplay.  Stop guessing and start choosing the perfect processor for your budget and performance needs. Find more CPU insights at https://build-pc-guide.com.</description>
+      <title>CPU: The Brains of Your PC</title>
+      <description>Understanding the processor is vital. We&#x27;ll demystify Intel vs. AMD, core counts, clock speeds, and integrated graphics. Learn what each number means and how to pick the CPU that fits your budget and performance needs.  For in-depth guides and comparisons, visit https://build-pc-guide.com today!</description>
       <link>https://build-pc-guide.com</link>
       <guid isPermaLink="false">build-pc-guide-ep2</guid>
       <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/ep2.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>The CPU is the brain of your PC, especially for gaming! We&#x27;ll dive deep into Intel vs. AMD, core counts, clock speeds, and what specs truly matter for smooth gameplay.  Stop guessing and start choosing the perfect processor for your budget and performance needs. Find more CPU insights at https://build-pc-guide.com.</itunes:summary>
+      <itunes:summary>Understanding the processor is vital. We&#x27;ll demystify Intel vs. AMD, core counts, clock speeds, and integrated graphics. Learn what each number means and how to pick the CPU that fits your budget and performance needs.  For in-depth guides and comparisons, visit https://build-pc-guide.com today!</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Graphics Card Guide: Finding Your Ideal GPU</title>
-      <description>Unlock stunning visuals and buttery-smooth frame rates by selecting the right graphics card. This episode explains GPU architectures, VRAM, ray tracing, and how to balance power with your budget.  Make an informed decision for your gaming or creative workstation. Explore our comprehensive GPU advice at https://build-pc-guide.com.</description>
+      <title>RAM: Boosting Your PC&#x27;s Speed</title>
+      <description>RAM, or Random Access Memory, plays a huge role in multitasking and overall system responsiveness. We&#x27;ll cover DDR generations, speeds, capacities, and dual-channel configurations.  Discover how much RAM you really need for gaming, work, or everyday use at https://build-pc-guide.com.</description>
       <link>https://build-pc-guide.com</link>
       <guid isPermaLink="false">build-pc-guide-ep3</guid>
       <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/ep3.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Unlock stunning visuals and buttery-smooth frame rates by selecting the right graphics card. This episode explains GPU architectures, VRAM, ray tracing, and how to balance power with your budget.  Make an informed decision for your gaming or creative workstation. Explore our comprehensive GPU advice at https://build-pc-guide.com.</itunes:summary>
+      <itunes:summary>RAM, or Random Access Memory, plays a huge role in multitasking and overall system responsiveness. We&#x27;ll cover DDR generations, speeds, capacities, and dual-channel configurations.  Discover how much RAM you really need for gaming, work, or everyday use at https://build-pc-guide.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Graphics Cards Explained</title>
+      <description>Unraveling the mysteries of GPUs can be daunting! This episode breaks down NVIDIA vs. AMD, VRAM, frame rates, and different card tiers.  Learn how to select the perfect graphics card for your gaming aspirations or creative workflows by visiting https://build-pc-guide.com.</description>
+      <link>https://build-pc-guide.com</link>
+      <guid isPermaLink="false">build-pc-guide-ep4</guid>
+      <pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/ep4.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Unraveling the mysteries of GPUs can be daunting! This episode breaks down NVIDIA vs. AMD, VRAM, frame rates, and different card tiers.  Learn how to select the perfect graphics card for your gaming aspirations or creative workflows by visiting https://build-pc-guide.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Motherboard Compatibility Made Easy</title>
+      <description>The motherboard is the backbone of your build. We&#x27;ll explain chipsets, sockets, form factors, and essential connectivity options like PCIe slots and M.2.  Ensure seamless compatibility for all your components with our expert advice at https://build-pc-guide.com.</description>
+      <link>https://build-pc-guide.com</link>
+      <guid isPermaLink="false">build-pc-guide-ep5</guid>
+      <pubDate>Wed, 24 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/ep5.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>The motherboard is the backbone of your build. We&#x27;ll explain chipsets, sockets, form factors, and essential connectivity options like PCIe slots and M.2.  Ensure seamless compatibility for all your components with our expert advice at https://build-pc-guide.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Power Supplies: Don&#x27;t Get Fried!</title>
+      <description>A reliable power supply unit (PSU) is non-negotiable for a stable PC. We&#x27;ll discuss wattage calculations, efficiency ratings (80 Plus Bronze, Gold, etc.), and modularity.  Learn how to choose the right PSU to power your dream machine safely at https://build-pc-guide.com.</description>
+      <link>https://build-pc-guide.com</link>
+      <guid isPermaLink="false">build-pc-guide-ep6</guid>
+      <pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/build-pc-guide/ep6.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>A reliable power supply unit (PSU) is non-negotiable for a stable PC. We&#x27;ll discuss wattage calculations, efficiency ratings (80 Plus Bronze, Gold, etc.), and modularity.  Learn how to choose the right PSU to power your dream machine safely at https://build-pc-guide.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
   </channel>

@@ -6,39 +6,70 @@
     <description>Ready to trade the daily grind for open roads and starry skies? Welcome to Epic Van Life, your ultimate guide to living the dream on wheels! We&#x27;re here to inspire, educate, and entertain fellow adventurers who crave the freedom of van life and the thrill of spontaneous camping. From finding the perfect van and DIY build tips to navigating remote campgrounds, we cover it all with a friendly, down-to-earth vibe. Join us as we share unforgettable travel stories and help you plan your own breathtaking escape. Whether you&#x27;re a seasoned nomad or just dreaming of your first road trip, Epic Van Life is your go-to resource for all things van life and camping. Let us be your compass for epic road trips! We&#x27;ll dive into budget-friendly hacks and explore stunning national parks. Learn how to live sustainably on the road through our weekly episodes. Visit us at https://epicvanlife.com to learn more and join our thriving community. Get ready to embrace the spirit of adventure and make your own epic memories with Epic Van Life! Your freedom awaits.</description>
     <language>en-us</language>
     <itunes:author>Epic Van Life Podcast</itunes:author>
+    <itunes:owner><itunes:name>Editorial Team</itunes:name><itunes:email>bachvelo@gmail.com</itunes:email></itunes:owner>
     <itunes:summary>Ready to trade the daily grind for open roads and starry skies? Welcome to Epic Van Life, your ultimate guide to living the dream on wheels! We&#x27;re here to inspire, educate, and entertain fellow adventurers who crave the freedom of van life and the thrill of spontaneous camping. From finding the perfect van and DIY build tips to navigating remote campgrounds, we cover it all with a friendly, down-to-earth vibe. Join us as we share unforgettable travel stories and help you plan your own breathtaking escape. Whether you&#x27;re a seasoned nomad or just dreaming of your first road trip, Epic Van Life is your go-to resource for all things van life and camping. Let us be your compass for epic road trips! We&#x27;ll dive into budget-friendly hacks and explore stunning national parks. Learn how to live sustainably on the road through our weekly episodes. Visit us at https://epicvanlife.com to learn more and join our thriving community. Get ready to embrace the spirit of adventure and make your own epic memories with Epic Van Life! Your freedom awaits.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:image href="https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/cover.jpg"/>
     <image><url>https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/cover.jpg</url><title>Epic Van Life Podcast</title><link>https://epicvanlife.com</link></image>
     <item>
-      <title>Finding Freedom: Your First Van Conversion Story</title>
-      <description>Dreaming of the open road? This episode dives into the exciting journey of converting your first van. We&#x27;ll share practical tips, common pitfalls to avoid, and the sheer joy of creating your mobile home. Get inspired to start your own epic van life adventure and discover how to make it happen. Find more resources and inspiration at https://epicvanlife.com. Your adventure begins now!</description>
+      <title>Van Life Budgeting: Adventures Without Breaking Bank</title>
+      <description>Dreaming of hitting the road but worried about cost? This episode dives deep into smart van life budgeting strategies. We&#x27;ll share tips on finding affordable campsites, cooking delicious meals on a dime, and making your van adventure sustainable without sacrificing fun. Discover how to maximize your travel experiences while minimizing expenses. Start planning your epic journey today by visiting https://epicvanlife.com.</description>
       <link>https://epicvanlife.com</link>
       <guid isPermaLink="false">epicvanlife-ep1</guid>
       <pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/ep1.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Dreaming of the open road? This episode dives into the exciting journey of converting your first van. We&#x27;ll share practical tips, common pitfalls to avoid, and the sheer joy of creating your mobile home. Get inspired to start your own epic van life adventure and discover how to make it happen. Find more resources and inspiration at https://epicvanlife.com. Your adventure begins now!</itunes:summary>
+      <itunes:summary>Dreaming of hitting the road but worried about cost? This episode dives deep into smart van life budgeting strategies. We&#x27;ll share tips on finding affordable campsites, cooking delicious meals on a dime, and making your van adventure sustainable without sacrificing fun. Discover how to maximize your travel experiences while minimizing expenses. Start planning your epic journey today by visiting https://epicvanlife.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Wild Camping Secrets: Unforgettable Stays Under the Stars</title>
-      <description>Experience the magic of truly wild camping! We explore the best ways to find hidden gems, practice Leave No Trace principles, and wake up to breathtaking views. Learn how to be self-sufficient, stay safe, and connect deeply with nature. This episode is packed with insider knowledge for your most memorable camping trips. Start planning your escape at https://epicvanlife.com. Embrace the wild!</description>
+      <title>Choosing Your Perfect Van: From Skoolie to Sprinter</title>
+      <description>So many vans, so little time! We break down the most popular van conversion options, from retrofitted school buses to sleek Mercedes Sprinters. Learn about the pros and cons of each, what to look for during a purchase, and essential features for comfortable van living. Whether you&#x27;re a solo traveler or a family, find the ideal mobile home for your adventures. Explore more at https://epicvanlife.com.</description>
       <link>https://epicvanlife.com</link>
       <guid isPermaLink="false">epicvanlife-ep2</guid>
       <pubDate>Sat, 27 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/ep2.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Experience the magic of truly wild camping! We explore the best ways to find hidden gems, practice Leave No Trace principles, and wake up to breathtaking views. Learn how to be self-sufficient, stay safe, and connect deeply with nature. This episode is packed with insider knowledge for your most memorable camping trips. Start planning your escape at https://epicvanlife.com. Embrace the wild!</itunes:summary>
+      <itunes:summary>So many vans, so little time! We break down the most popular van conversion options, from retrofitted school buses to sleek Mercedes Sprinters. Learn about the pros and cons of each, what to look for during a purchase, and essential features for comfortable van living. Whether you&#x27;re a solo traveler or a family, find the ideal mobile home for your adventures. Explore more at https://epicvanlife.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
     <item>
-      <title>Budget Van Life: Epic Adventures Without Breaking the Bank</title>
-      <description>Think van life is expensive? Think again! We reveal our top strategies for enjoying epic adventures on a budget. From smart meal planning to finding free campsites and maximizing fuel efficiency, we&#x27;ll show you how to stretch your dollars further. Don&#x27;t let finances hold back your dreams of freedom and exploration. Get started on your affordable journey at https://epicvanlife.com. Adventure awaits!</description>
+      <title>Campfire Cooking Masterclass: Delicious Meals Anywhere</title>
+      <description>Elevate your camp cuisine! Forget bland trail mix; we&#x27;re exploring incredible campfire cooking recipes and techniques. From one-pot wonders to gourmet grilled meals, you&#x27;ll learn how to create delicious food with minimal gear. We&#x27;ll share tips for fresh ingredients, food storage, and easy cleanup. Get ready to impress your fellow campers and enjoy unforgettable meals under the stars. Find inspiration at https://epicvanlife.com.</description>
       <link>https://epicvanlife.com</link>
       <guid isPermaLink="false">epicvanlife-ep3</guid>
       <pubDate>Fri, 26 Jun 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/ep3.mp3" type="audio/mpeg" length="1000000"/>
-      <itunes:summary>Think van life is expensive? Think again! We reveal our top strategies for enjoying epic adventures on a budget. From smart meal planning to finding free campsites and maximizing fuel efficiency, we&#x27;ll show you how to stretch your dollars further. Don&#x27;t let finances hold back your dreams of freedom and exploration. Get started on your affordable journey at https://epicvanlife.com. Adventure awaits!</itunes:summary>
+      <itunes:summary>Elevate your camp cuisine! Forget bland trail mix; we&#x27;re exploring incredible campfire cooking recipes and techniques. From one-pot wonders to gourmet grilled meals, you&#x27;ll learn how to create delicious food with minimal gear. We&#x27;ll share tips for fresh ingredients, food storage, and easy cleanup. Get ready to impress your fellow campers and enjoy unforgettable meals under the stars. Find inspiration at https://epicvanlife.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Van Life Safety: Staying Secure on the Road</title>
+      <description>Your safety is paramount when living the van life. This episode covers essential safety tips for solo travelers and couples alike. We discuss securing your vehicle, awareness of your surroundings, basic self-defense, and staying connected while remote. Learn how to prepare for unexpected situations and travel with peace of mind. Your safety journey starts at https://epicvanlife.com.</description>
+      <link>https://epicvanlife.com</link>
+      <guid isPermaLink="false">epicvanlife-ep4</guid>
+      <pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/ep4.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Your safety is paramount when living the van life. This episode covers essential safety tips for solo travelers and couples alike. We discuss securing your vehicle, awareness of your surroundings, basic self-defense, and staying connected while remote. Learn how to prepare for unexpected situations and travel with peace of mind. Your safety journey starts at https://epicvanlife.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Hidden Gems: Undiscovered Camping Spots Across America</title>
+      <description>Tired of crowded campgrounds? We&#x27;re revealing some of America&#x27;s best-kept secrets - incredible, less-trafficked camping locations. From secluded desert landscapes to peaceful forest retreats, discover breathtaking spots perfect for your next van life escape. Get ready for solitude and stunning scenery away from the usual tourist trails. Your next adventure awaits at https://epicvanlife.com.</description>
+      <link>https://epicvanlife.com</link>
+      <guid isPermaLink="false">epicvanlife-ep5</guid>
+      <pubDate>Wed, 24 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/ep5.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Tired of crowded campgrounds? We&#x27;re revealing some of America&#x27;s best-kept secrets - incredible, less-trafficked camping locations. From secluded desert landscapes to peaceful forest retreats, discover breathtaking spots perfect for your next van life escape. Get ready for solitude and stunning scenery away from the usual tourist trails. Your next adventure awaits at https://epicvanlife.com.</itunes:summary>
+      <itunes:duration>00:01:30</itunes:duration>
+    </item>
+    <item>
+      <title>Van Build Essentials: Power, Water, and Comfort Hacks</title>
+      <description>Unlock the secrets to a comfortable and functional van build. This episode covers the essential systems: reliable power solutions, efficient water setups, and clever hacks for maximizing space and comfort. We&#x27;ll demystify solar panels, water tanks, and storage solutions to help you create your dream mobile home. Start building your epic life at https://epicvanlife.com.</description>
+      <link>https://epicvanlife.com</link>
+      <guid isPermaLink="false">epicvanlife-ep6</guid>
+      <pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://vidcogroup2020-bit.github.io/podcasts/epicvanlife/ep6.mp3" type="audio/mpeg" length="1000000"/>
+      <itunes:summary>Unlock the secrets to a comfortable and functional van build. This episode covers the essential systems: reliable power solutions, efficient water setups, and clever hacks for maximizing space and comfort. We&#x27;ll demystify solar panels, water tanks, and storage solutions to help you create your dream mobile home. Start building your epic life at https://epicvanlife.com.</itunes:summary>
       <itunes:duration>00:01:30</itunes:duration>
     </item>
   </channel>
